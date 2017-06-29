@@ -1,4 +1,4 @@
-"Kiki is a Python/wxPython-based environment for testing regular expressions. Specify a regular expression and a text to match against, and Kiki will highlight the matches using colors and numbers for matched subgroups."
+"_Kiki is a Python/wxPython-based environment for testing regular expressions. Specify a regular expression and a text to match against, and Kiki will highlight the matches using colors and numbers for matched subgroups._"
 -- [from the original Google Code page](https://code.google.com/p/kiki-re)
 
 kiki-re seems to be an abandoned project.  At least five folks exported the original project to their GitHub account.  Unfortunately, there is no forking connection between them so you can only see their connections below.  If I missed a repo, please tell me.
